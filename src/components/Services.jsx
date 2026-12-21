@@ -58,8 +58,8 @@ const Services = () => {
   ];
 
   const stats = [
-    { value: '5+', label: 'Projects Delivered' },
-    { value: '5+', label: 'Happy Clients' },
+    { value: '25+', label: 'Projects Delivered' },
+    { value: '25+', label: 'Happy Clients' },
     { value: '5+', label: 'Core Services' },
     { value: '100%', label: 'Commitment' }
   ];
