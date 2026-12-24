@@ -151,7 +151,7 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   className="w-full px-5 py-4 bg-brand-surface border border-border rounded-xl focus:border-brand-accent outline-none transition-colors text-brand-text" 
-                  placeholder="John Doe"
+                  placeholder="Name"
                 />
               </div>
               
@@ -163,7 +163,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   className="w-full px-5 py-4 bg-brand-surface border border-border rounded-xl focus:border-brand-accent outline-none transition-colors text-brand-text" 
-                  placeholder="john@company.com"
+                  placeholder="Email"
                 />
               </div>
               
